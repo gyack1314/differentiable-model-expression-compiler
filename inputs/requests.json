@@ -1,0 +1,25 @@
+[
+  {
+    "id": "r1",
+    "outputs": [
+      "loss"
+    ],
+    "parameters": [
+      "a",
+      "b"
+    ],
+    "memory_bytes": 4096,
+    "checkpoints": 4
+  },
+  {
+    "id": "r2",
+    "outputs": [
+      "loss"
+    ],
+    "parameters": [
+      "b"
+    ],
+    "memory_bytes": 128,
+    "checkpoints": 0
+  }
+]

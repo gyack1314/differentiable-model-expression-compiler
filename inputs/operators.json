@@ -1,0 +1,28 @@
+{
+  "smooth_abs": [
+    {
+      "version": "1.0",
+      "domain": "finite",
+      "derivatives": [
+        "input"
+      ],
+      "contract": "binary64"
+    },
+    {
+      "version": "2.0",
+      "domain": "finite",
+      "derivatives": [],
+      "contract": "decimal64"
+    }
+  ],
+  "sum": [
+    {
+      "version": "1.0",
+      "domain": "finite-vector",
+      "derivatives": [
+        "input"
+      ],
+      "contract": "ordered"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+param a: m/s
+param b: m
+input t: s
+operator smooth_abs(x: m) -> m
+fn position(t) = if t >= 0 s then a * t + smooth_abs(b) else b
+output loss = sum((position(data.t) - data.y)^2)

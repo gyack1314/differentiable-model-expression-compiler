@@ -1,0 +1,12 @@
+[
+  {
+    "package": "fit-old",
+    "model": "models/fit.dmodel",
+    "operators": {
+      "smooth_abs": "1.0",
+      "sum": "1.0"
+    },
+    "dataset": "run-4:1",
+    "request": "r1"
+  }
+]
